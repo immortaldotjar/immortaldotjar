@@ -4,7 +4,7 @@
 
 I Design and create things which are playful and creative helping me to achieve my flow state 
 
-Besides all that I'm currently Advancing my knowledge in building Games and currently Working on Ravix.io (A web based multiplayer FPS game)
+Currently Advancing my knowledge in building Games and currently Working on Ravix.io (A web based multiplayer FPS game)
 
 
 ## My Stack:
